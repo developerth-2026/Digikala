@@ -1,0 +1,1039 @@
+{
+  "site": {
+    "name": "دیجی‌کالا",
+    "title": "فروشگاه اینترنتی دیجی کالا",
+    "logo": "../full-horizontal.svg",
+    "topBanner": "../picture/sticky.webp",
+    "searchPlaceholder": "جستجو",
+    "loginText": "ورود | ثبت‌نام",
+    "addressButtonText": "انتخاب آدرس",
+    "backToTopText": "بازگشت به بالا",
+    "supportText": "تلفن پشتیبانی ۶۱۹۳۰۰۰۰ - ۰۲۱|۰۲۱-۹۱۰۰۰۱۰۰|روز هفته، ۲۴ ساعته پاسخگوی شما هستیم",
+    "newsletter": {
+      "title": "همراه ما باشید",
+      "text": "با ثبت ایمیل، از جدید‌ترین تخفیف‌ها با‌خبر شوید",
+      "placeholder": "ایمیل شما",
+      "buttonText": "ثبت"
+    },
+    "sectionTitles": {
+      "categories": "دسته‌ بندی‌ها",
+      "brands": "محبوب‌ ترین برندها",
+      "vitamins": "ویتامین‌ها و مواد معدنی",
+      "topSellers": "پرفروش‌ترین‌ها"
+    }
+  },
+  "menu": [
+    {
+      "id": 1,
+      "label": "دسته‌بندی کالاها",
+      "icon": "fa-list",
+      "href": "#",
+      "primary": true,
+      "group": 1
+    },
+    {
+      "id": 2,
+      "label": "شگفت‌انگیزها",
+      "icon": "fa-percent",
+      "href": "#",
+      "primary": false,
+      "group": 2
+    },
+    {
+      "id": 3,
+      "label": "سوپرمارکت",
+      "icon": "fa-shopping-basket",
+      "href": "#",
+      "primary": false,
+      "group": 2
+    },
+    {
+      "id": 4,
+      "label": "طلا و نقره دیجیتال",
+      "icon": "fa-diamond",
+      "href": "#",
+      "primary": false,
+      "group": 2
+    },
+    {
+      "id": 5,
+      "label": "پرفروش‌ ترین‌ها",
+      "icon": "fa-fire",
+      "href": "#",
+      "primary": false,
+      "group": 2
+    },
+    {
+      "id": 6,
+      "label": "سوالی دارید؟",
+      "icon": null,
+      "href": "#",
+      "primary": false,
+      "group": 3
+    },
+    {
+      "id": 7,
+      "label": "در دیجی‌کالا بفروشید",
+      "icon": null,
+      "href": "#",
+      "primary": false,
+      "group": 3
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": 1,
+      "image": "../picture/20951d666bd46aec15b540b4b3af38d536b6d62e_1785311641.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "image": "../picture/2915dc5751c9570c9abb7a767bc21f4a336ab629_1785591388.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "image": "../picture/3b30820bcfbdfcdb53082611ed1b90004c34116b_1785525042.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "image": "../picture/41ef94595f5fd1efbe94c94a439c73740688282a_1785327613.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "image": "../picture/563561b32c6c57a0a91f292b58e3f1e75423cff5_1785321362.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "image": "../picture/6cde84c77bce852fb7c4f19d4e7afd9c7c206d4f_1785311853.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "image": "../picture/8b892d50a794814d9cc1f8c6e4851ce8c79f0d72_1785526844.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "image": "../picture/a374e0c2101db8c2b427a7699f74f7dbca1241d4_1785565750.gif",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "image": "../picture/c7612ccc4dab14222a6bcf8f627e0d4760108a55_1785240669.webp",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "label": "پرس و جوکن",
+      "image": "../story/00b4384f66e59495cc2bb2c050d0d0ebddc318b0_1785581538.webp",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "label": "تا٪۱۷ تخفیف طلا",
+      "image": "../story/3b78c0da204cdf1e3f9456bc88a6f9fab207c3cb_1738825186.webp",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "label": "طلاونقره دیجیتال",
+      "image": "../story/57c39ef7e3df9682a1c50da73500c74faadf5eb6_1782816426.webp",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "label": "دیجی‌ کارت",
+      "image": "../story/682cb9c6aa593f26e1908cb0354285628e916a79_1785602818.webp",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "label": "دیجی پلاس",
+      "image": "../story/74a5ac2c42df40e2b9e9a1f7ef2fbb87a8f13cad_1771936893.webp",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "label": "انبارتکانی ابزار",
+      "image": "../story/853430507f34c198d48b14b553560c78645e37cd_1785679805.webp",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "label": "سوپرمارکت",
+      "image": "../story/856d2daf9782a77d34755204955c745d401582f2_1784737192.webp",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "label": "دیجی استایل",
+      "image": "../story/ae21e2324e1f2261bb9cc7feff58fa34b258afc8_1782109141.webp",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "label": "عطر",
+      "image": "../story/f3a35b27e3080b6834faf9dbee3e174e81140e1a_1746616168.webp",
+      "link": "#"
+    },
+    {
+      "id": 10,
+      "label": "بیشتر",
+      "image": null,
+      "link": "#"
+    }
+  ],
+  "offerSections": [
+    {
+      "id": 1,
+      "slug": "amazing",
+      "title": "شگفت‌انگیزها",
+      "color": "#CE1135",
+      "image": "../Screenshot 2026-08-04 at 5.26.58\u202fAM.png",
+      "viewAllText": "مشاهده همه",
+      "products": [
+        {
+          "id": 1,
+          "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+          "description": "موجود در انبار دیجی‌کالا",
+          "price": 948000,
+          "discount": 15,
+          "image": "../picture/1.webp"
+        },
+        {
+          "id": 2,
+          "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+          "description": "ارسال سریع به سراسر کشور",
+          "price": 667000,
+          "discount": 20,
+          "image": "../picture/2.webp"
+        },
+        {
+          "id": 3,
+          "title": "موتور طرح باکسر ۲۰۰سی سی",
+          "description": "گارانتی اصالت و سلامت فیزیکی",
+          "price": 320000,
+          "discount": 5,
+          "image": "../picture/3.webp"
+        },
+        {
+          "id": 4,
+          "title": "استیک با سایز ۱۶۵ میلی متری",
+          "description": "ارسال رایگان",
+          "price": 36000,
+          "discount": 12,
+          "image": "../picture/4.webp"
+        },
+        {
+          "id": 5,
+          "title": "یخچال اسنوا ساید",
+          "description": "گارانتی ۱۸ ماهه",
+          "price": 56000,
+          "discount": 25,
+          "image": "../picture/5.webp"
+        },
+        {
+          "id": 6,
+          "title": "سه راهی شارژر",
+          "description": "تحویل اکسپرس",
+          "price": 600000,
+          "discount": 8,
+          "image": "../picture/6.webp"
+        },
+        {
+          "id": 7,
+          "title": "مداد مخصوص ابرو",
+          "description": "تخفیف ویژه این هفته",
+          "price": 900000,
+          "discount": 30,
+          "image": "../picture/7.webp"
+        },
+        {
+          "id": 8,
+          "title": "هدست مخصوص گیمینگ",
+          "description": "گارانتی اصالت و سلامت فیزیکی",
+          "price": 2900000,
+          "discount": 18,
+          "image": "../picture/8.webp"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "supermarket",
+      "title": "سوپرمارکت",
+      "color": "#5AAF0E",
+      "image": "../picture/f1.png",
+      "viewAllText": "مشاهده همه",
+      "products": [
+        {
+          "id": 1,
+          "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+          "description": "موجود در انبار دیجی‌کالا",
+          "price": 948000,
+          "discount": 15,
+          "image": "../picture/1.webp"
+        },
+        {
+          "id": 2,
+          "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+          "description": "ارسال سریع به سراسر کشور",
+          "price": 667000,
+          "discount": 20,
+          "image": "../picture/2.webp"
+        },
+        {
+          "id": 3,
+          "title": "موتور طرح باکسر ۲۰۰سی سی",
+          "description": "گارانتی اصالت و سلامت فیزیکی",
+          "price": 320000,
+          "discount": 5,
+          "image": "../picture/3.webp"
+        },
+        {
+          "id": 4,
+          "title": "استیک با سایز ۱۶۵ میلی متری",
+          "description": "ارسال رایگان",
+          "price": 36000,
+          "discount": 12,
+          "image": "../picture/4.webp"
+        },
+        {
+          "id": 5,
+          "title": "یخچال اسنوا ساید",
+          "description": "گارانتی ۱۸ ماهه",
+          "price": 56000,
+          "discount": 25,
+          "image": "../picture/5.webp"
+        },
+        {
+          "id": 6,
+          "title": "سه راهی شارژر",
+          "description": "تحویل اکسپرس",
+          "price": 600000,
+          "discount": 8,
+          "image": "../picture/6.webp"
+        },
+        {
+          "id": 7,
+          "title": "مداد مخصوص ابرو",
+          "description": "تخفیف ویژه این هفته",
+          "price": 900000,
+          "discount": 30,
+          "image": "../picture/7.webp"
+        },
+        {
+          "id": 8,
+          "title": "هدست مخصوص گیمینگ",
+          "description": "گارانتی اصالت و سلامت فیزیکی",
+          "price": 2900000,
+          "discount": 18,
+          "image": "../picture/8.webp"
+        }
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "group": "row-1",
+      "order": 1,
+      "image": "../picture/c4.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "group": "row-1",
+      "order": 2,
+      "image": "../picture/c3.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "group": "row-1",
+      "order": 3,
+      "image": "../picture/c2.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "group": "row-1",
+      "order": 4,
+      "image": "../picture/c1.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "group": "row-2",
+      "order": 1,
+      "image": "../picture/c8.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "group": "row-2",
+      "order": 2,
+      "image": "../picture/c7.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "group": "row-2",
+      "order": 3,
+      "image": "../picture/c6.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "group": "row-2",
+      "order": 4,
+      "image": "../picture/c5.gif",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "group": "pair-1",
+      "order": 1,
+      "image": "../ds/o1.gif",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 10,
+      "group": "pair-1",
+      "order": 2,
+      "image": "../ds/o2.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 11,
+      "group": "pair-2",
+      "order": 1,
+      "image": "../ds/o3.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 12,
+      "group": "pair-2",
+      "order": 2,
+      "image": "../ds/o4.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 13,
+      "group": "pair-3",
+      "order": 1,
+      "image": "../picture/ffrt.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    },
+    {
+      "id": 14,
+      "group": "pair-3",
+      "order": 2,
+      "image": "../picture/rrr.jpg",
+      "alt": "بنر تبلیغاتی",
+      "link": "#"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "label": "گوشی موبایل",
+      "image": "../ds/q1.webp",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "label": "لپ تاپ",
+      "image": "../ds/q2.webp",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "label": "کالای دیجیتال",
+      "image": "../ds/q3.webp",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "label": "خانه و آشپزخانه",
+      "image": "../ds/q4.webp",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "label": "لوازم خانه و برقی",
+      "image": "../ds/q5.webp",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "label": "آرایشی بهداشتی",
+      "image": "../ds/q6.webp",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "label": "مد و پوشاک",
+      "image": "../ds/q7.webp",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "label": "طلا و نقره",
+      "image": "../ds/q8.webp",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "label": "خودرو و موتور سیکلت",
+      "image": "../ds/q9.webp",
+      "link": "#"
+    },
+    {
+      "id": 10,
+      "label": "ابزارآلات و تجهیزات",
+      "image": "../ds/q10.webp",
+      "link": "#"
+    },
+    {
+      "id": 11,
+      "label": "تجهیزات پزشکی و سلامت",
+      "image": "../ds/q11.webp",
+      "link": "#"
+    },
+    {
+      "id": 12,
+      "label": "کتاب لوازم تحریر و هنر",
+      "image": "../ds/q12.webp",
+      "link": "#"
+    },
+    {
+      "id": 13,
+      "label": "پت شاپ",
+      "image": "../ds/q19.webp",
+      "link": "#"
+    },
+    {
+      "id": 14,
+      "label": "ورزش و سفر",
+      "image": "../ds/q14.webp",
+      "link": "#"
+    },
+    {
+      "id": 15,
+      "label": "کارت هدیه",
+      "image": "../ds/q15.webp",
+      "link": "#"
+    },
+    {
+      "id": 16,
+      "label": "کالای خوراکی و اساسی",
+      "image": "../ds/q16.webp",
+      "link": "#"
+    },
+    {
+      "id": 17,
+      "label": "اسباب بازی",
+      "image": "../ds/q17.webp",
+      "link": "#"
+    },
+    {
+      "id": 18,
+      "label": "محصولات بومی",
+      "image": "../ds/q18.webp",
+      "link": "#"
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "سامسونگ",
+      "image": "https://placehold.co/160x100/png?text=Samsung",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "name": "اپل",
+      "image": "https://placehold.co/160x100/png?text=Apple",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "name": "شیائومی",
+      "image": "https://placehold.co/160x100/png?text=Xiaomi",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "name": "ایسوس",
+      "image": "https://placehold.co/160x100/png?text=Asus",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "name": "لنوو",
+      "image": "https://placehold.co/160x100/png?text=Lenovo",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "name": "اچ‌پی",
+      "image": "https://placehold.co/160x100/png?text=HP",
+      "link": "#"
+    },
+    {
+      "id": 7,
+      "name": "دل",
+      "image": "https://placehold.co/160x100/png?text=Dell",
+      "link": "#"
+    },
+    {
+      "id": 8,
+      "name": "ال‌جی",
+      "image": "https://placehold.co/160x100/png?text=LG",
+      "link": "#"
+    },
+    {
+      "id": 9,
+      "name": "سونی",
+      "image": "https://placehold.co/160x100/png?text=Sony",
+      "link": "#"
+    },
+    {
+      "id": 10,
+      "name": "بوش",
+      "image": "https://placehold.co/160x100/png?text=Bosch",
+      "link": "#"
+    },
+    {
+      "id": 11,
+      "name": "اسنوا",
+      "image": "https://placehold.co/160x100/png?text=Snowa",
+      "link": "#"
+    },
+    {
+      "id": 12,
+      "name": "پاکشوما",
+      "image": "https://placehold.co/160x100/png?text=Pakshoma",
+      "link": "#"
+    },
+    {
+      "id": 13,
+      "name": "نایک",
+      "image": "https://placehold.co/160x100/png?text=Nike",
+      "link": "#"
+    },
+    {
+      "id": 14,
+      "name": "آدیداس",
+      "image": "https://placehold.co/160x100/png?text=Adidas",
+      "link": "#"
+    }
+  ],
+  "vitamins": [
+    {
+      "id": 1,
+      "title": "ویتامین C",
+      "price": 420000,
+      "image": "https://placehold.co/160x100/png?text=Vitamin+C"
+    },
+    {
+      "id": 2,
+      "title": "ویتامین D",
+      "price": 380000,
+      "image": "https://placehold.co/160x100/png?text=Vitamin+D"
+    },
+    {
+      "id": 3,
+      "title": "مولتی ویتامین",
+      "price": 650000,
+      "image": "https://placehold.co/160x100/png?text=Multivitamin"
+    },
+    {
+      "id": 4,
+      "title": "زینک",
+      "price": 290000,
+      "image": "https://placehold.co/160x100/png?text=Zinc"
+    },
+    {
+      "id": 5,
+      "title": "منیزیم",
+      "price": 340000,
+      "image": "https://placehold.co/160x100/png?text=Magnesium"
+    },
+    {
+      "id": 6,
+      "title": "کلسیم",
+      "price": 310000,
+      "image": "https://placehold.co/160x100/png?text=Calcium"
+    },
+    {
+      "id": 7,
+      "title": "امگا ۳",
+      "price": 720000,
+      "image": "https://placehold.co/160x100/png?text=Omega+3"
+    },
+    {
+      "id": 8,
+      "title": "آهن",
+      "price": 260000,
+      "image": "https://placehold.co/160x100/png?text=Iron"
+    },
+    {
+      "id": 9,
+      "title": "ویتامین B12",
+      "price": 450000,
+      "image": "https://placehold.co/160x100/png?text=Vitamin+B12"
+    },
+    {
+      "id": 10,
+      "title": "پروبیوتیک",
+      "price": 580000,
+      "image": "https://placehold.co/160x100/png?text=Probiotic"
+    },
+    {
+      "id": 11,
+      "title": "کلاژن",
+      "price": 890000,
+      "image": "https://placehold.co/160x100/png?text=Collagen"
+    },
+    {
+      "id": 12,
+      "title": "ملاتونین",
+      "price": 330000,
+      "image": "https://placehold.co/160x100/png?text=Melatonin"
+    }
+  ],
+  "topSellers": [
+  {
+    "id": 1,
+    "rank": 1,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/1.webp"
+  },
+  {
+    "id": 2,
+    "rank": 2,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/2.webp"
+  },
+  {
+    "id": 3,
+    "rank": 3,
+    "title": "موتور طرح باکسر ۲۰۰ سی‌سی",
+    "image": "../picture/3.webp"
+  },
+  {
+    "id": 4,
+    "rank": 4,
+    "title": "استیک با سایز ۱۶۵ میلی‌متری",
+    "image": "../picture/4.webp"
+  },
+  {
+    "id": 5,
+    "rank": 5,
+    "title": "یخچال اسنوا ساید",
+    "image": "../picture/5.webp"
+  },
+  {
+    "id": 6,
+    "rank": 6,
+    "title": "سه‌راهی شارژر",
+    "image": "../picture/6.webp"
+  },
+  {
+    "id": 7,
+    "rank": 7,
+    "title": "مداد مخصوص ابرو",
+    "image": "../picture/7.webp"
+  },
+  {
+    "id": 8,
+    "rank": 8,
+    "title": "هدست مخصوص گیمینگ",
+    "image": "../picture/8.webp"
+  },
+  {
+    "id": 9,
+    "rank": 9,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/1.webp"
+  },
+  {
+    "id": 10,
+    "rank": 10,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/2.webp"
+  },
+  {
+    "id": 11,
+    "rank": 11,
+    "title": "موتور طرح باکسر ۲۰۰ سی‌سی",
+    "image": "../picture/3.webp"
+  },
+  {
+    "id": 12,
+    "rank": 12,
+    "title": "استیک با سایز ۱۶۵ میلی‌متری",
+    "image": "../picture/4.webp"
+  },
+  {
+    "id": 13,
+    "rank": 13,
+    "title": "یخچال اسنوا ساید",
+    "image": "../picture/5.webp"
+  },
+  {
+    "id": 14,
+    "rank": 14,
+    "title": "سه‌راهی شارژر",
+    "image": "../picture/6.webp"
+  },
+  {
+    "id": 15,
+    "rank": 15,
+    "title": "مداد مخصوص ابرو",
+    "image": "../picture/7.webp"
+  },
+  {
+    "id": 16,
+    "rank": 16,
+    "title": "هدست مخصوص گیمینگ",
+    "image": "../picture/8.webp"
+  },
+  {
+    "id": 17,
+    "rank": 17,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/1.webp"
+  },
+  {
+    "id": 18,
+    "rank": 18,
+    "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+    "image": "../picture/2.webp"
+  }
+],
+  "products": [
+    {
+      "id": 1,
+      "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+      "description": "موجود در انبار دیجی‌کالا",
+      "price": 948000,
+      "discount": 15,
+      "image": "../picture/1.webp"
+    },
+    {
+      "id": 2,
+      "title": "کره بادام زمینی جیپ عمارلو ۴۰۰ گرم",
+      "description": "ارسال سریع به سراسر کشور",
+      "price": 667000,
+      "discount": 20,
+      "image": "../picture/2.webp"
+    },
+    {
+      "id": 3,
+      "title": "موتور طرح باکسر ۲۰۰سی سی",
+      "description": "گارانتی اصالت و سلامت فیزیکی",
+      "price": 320000000,
+      "discount": 5,
+      "image": "../picture/3.webp"
+    },
+    {
+      "id": 4,
+      "title": "استیک با سایز ۱۶۵ میلی متری",
+      "description": "ارسال رایگان",
+      "price": 3600000,
+      "discount": 12,
+      "image": "../picture/4.webp"
+    },
+    {
+      "id": 5,
+      "title": "یخچال اسنوا ساید",
+      "description": "گارانتی ۱۸ ماهه",
+      "price": 5600000,
+      "discount": 25,
+      "image": "../picture/5.webp"
+    },
+    {
+      "id": 6,
+      "title": "سه راهی شارژر",
+      "description": "تحویل اکسپرس",
+      "price": 600000,
+      "discount": 8,
+      "image": "../picture/6.webp"
+    },
+    {
+      "id": 7,
+      "title": "مداد مخصوص ابرو",
+      "description": "تخفیف ویژه این هفته",
+      "price": 900000,
+      "discount": 30,
+      "image": "../picture/7.webp"
+    },
+    {
+      "id": 8,
+      "title": "هدست مخصوص گیمینگ",
+      "description": "گارانتی اصالت و سلامت فیزیکی",
+      "price": 2900000,
+      "discount": 18,
+      "image": "../picture/8.webp"
+    }
+  ],
+  "footerFeatures": [
+    {
+      "id": 1,
+      "label": "ارسال سریع",
+      "image": "../picture/1.svg"
+    },
+    {
+      "id": 2,
+      "label": "ضمانت کیفیت",
+      "image": "../picture/2.svg"
+    },
+    {
+      "id": 3,
+      "label": "پرداخت امن",
+      "image": "../picture/3.svg"
+    },
+    {
+      "id": 4,
+      "label": "پشتیبانی",
+      "image": "../picture/4.svg"
+    }
+  ],
+  "footerLinks": [
+    {
+      "id": 1,
+      "title": "با دیجی‌کالا",
+      "links": [
+        {
+          "label": "اتاق خبر دیجی‌کالا",
+          "href": "#"
+        },
+        {
+          "label": "فروش در دیجی‌کالا",
+          "href": "#"
+        },
+        {
+          "label": "فرصت‌های شغلی",
+          "href": "#"
+        },
+        {
+          "label": "گزارش تخلف",
+          "href": "#"
+        },
+        {
+          "label": "تماس با دیجی‌کالا",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "خدمات مشتریان",
+      "links": [
+        {
+          "label": "پاسخ به پرسش‌های متداول",
+          "href": "#"
+        },
+        {
+          "label": "رویه بازگرداندن کالا",
+          "href": "#"
+        },
+        {
+          "label": "شرایط استفاده",
+          "href": "#"
+        },
+        {
+          "label": "حریم خصوصی",
+          "href": "#"
+        },
+        {
+          "label": "گزارش باگ",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "راهنمای خرید از دیجی‌کالا",
+      "links": [
+        {
+          "label": "نحوه ثبت سفارش",
+          "href": "#"
+        },
+        {
+          "label": "رویه ارسال سفارش",
+          "href": "#"
+        },
+        {
+          "label": "شیوه‌های پرداخت",
+          "href": "#"
+        },
+        {
+          "label": "خرید اقساطی",
+          "href": "#"
+        },
+        {
+          "label": "ضمانت کالا",
+          "href": "#"
+        }
+      ]
+    }
+  ],
+  "socials": [
+    {
+      "id": 1,
+      "name": "اینستاگرام",
+      "icon": "fa-instagram",
+      "href": "#"
+    },
+    {
+      "id": 2,
+      "name": "تلگرام",
+      "icon": "fa-telegram",
+      "href": "#"
+    },
+    {
+      "id": 3,
+      "name": "لینکدین",
+      "icon": "fa-linkedin",
+      "href": "#"
+    },
+    {
+      "id": 4,
+      "name": "یوتیوب",
+      "icon": "fa-youtube-play",
+      "href": "#"
+    }
+  ]
+}
